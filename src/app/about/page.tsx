@@ -70,20 +70,22 @@ export default function AboutPage() {
               <h2 className="text-lg font-semibold text-white">Who made it</h2>
               <p className="mt-3">
                 I&apos;m Corey Haines. I run Conversion Factory, a marketing agency for B2B SaaS
-                companies. I write Swipe Files, a newsletter where I break down real-world marketing
-                strategies. And I build software products on the side because I can&apos;t help
-                myself.
-              </p>
-              <p className="mt-3">
-                You can read more about me at{" "}
+                companies, and I write Swipe Files, a newsletter where I break down real-world
+                marketing strategies. I spent years as a marketer before I learned to code, and now I
+                build software too, like This Business Does Not Exist. You can read more about me at{" "}
                 <a href="https://corey.co/" className={linkClass}>
                   corey.co
-                </a>{" "}
-                or see{" "}
+                </a>
+                , along with{" "}
                 <a href="https://corey.co/projects" className={linkClass}>
-                  everything I&apos;m working on
+                  everything I&apos;ve built
                 </a>
                 .
+              </p>
+              <p className="mt-3">
+                Building marketing tools is my passion now. For a long time, most marketing tools were
+                built by people who aren&apos;t marketers, and they don&apos;t understand marketing the
+                same way. I&apos;m building the marketing tools I wish I had.
               </p>
             </section>
 
