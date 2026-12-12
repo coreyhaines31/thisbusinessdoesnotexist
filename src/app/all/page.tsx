@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getAllCompanies } from "@/lib/companies";
 import { LogoMark } from "@/components/Logo";
+import { AboutThisDemo } from "@/components/AboutThisDemo";
 
 export const metadata: Metadata = {
   title: "All businesses that do not exist",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
 export default function AllPage() {
   const companies = getAllCompanies();
   return (
+    <>
     <div className="min-h-screen bg-neutral-950 px-6 py-14 text-white">
       <div className="mx-auto max-w-6xl">
         <h1 className="text-3xl font-bold tracking-tight md:text-5xl">
@@ -39,5 +41,7 @@ export default function AllPage() {
         </div>
       </div>
     </div>
+    <AboutThisDemo />
+    </>
   );
 }
