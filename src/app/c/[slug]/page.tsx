@@ -5,6 +5,7 @@ import { getAllSlugs, getCompany } from "@/lib/companies";
 import { BrandTheme } from "@/components/BrandTheme";
 import { ShuffleButton } from "@/components/ShuffleButton";
 import { TEMPLATES } from "@/components/templates";
+import { AboutThisDemo } from "@/components/AboutThisDemo";
 
 export async function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
@@ -51,6 +52,7 @@ export default async function CompanyPage({
           <Template company={company} />
         </BrandTheme>
       </div>
+      <AboutThisDemo />
     </div>
   );
 }
