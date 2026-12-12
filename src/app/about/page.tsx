@@ -6,7 +6,7 @@ import { AboutThisDemo } from "@/components/AboutThisDemo";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Why Corey Haines built This Business Does Not Exist, the AI-generated fake company demo, and what the name means.",
+    "Why Corey Haines built This Business Does Not Exist, the AI-generated fake company demo.",
   alternates: { canonical: "/about" },
 };
 
@@ -55,14 +55,6 @@ export default function AboutPage() {
                 whole company hang together. The startup version of the &ldquo;This X Does Not
                 Exist&rdquo; sites came out around 2019 and is gone now. So I built the full
                 version: one click, one believable company that doesn&apos;t exist.
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-lg font-semibold text-white">What the name means</h2>
-              <p className="mt-3">
-                It&apos;s a nod to the &ldquo;This X Does Not Exist&rdquo; family of sites, and
-                it&apos;s literal. Every business you see here is fiction.
               </p>
             </section>
 
